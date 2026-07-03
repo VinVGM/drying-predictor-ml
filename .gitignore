@@ -1,0 +1,42 @@
+# AWS IoT certificates — never commit private keys
+server/certs/
+
+# Trained model files (regenerate with train_and_save.py)
+server/models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Data files
+synthetic_sessions.csv
+server/sessions.db
+
+# Documents (local only — not source code)
+*.docx
+*.xlsx
+
+# Plots (regenerate with evaluate.py)
+plots/
+
+# AI agent instructions (not project code)
+CLAUDE.md
+frontend/CLAUDE.md
+frontend/AGENTS.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docs
+frontend/README.md

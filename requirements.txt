@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+awsiotsdk
+joblib
+pandas
+numpy
+scikit-learn
+scipy
