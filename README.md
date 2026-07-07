@@ -13,6 +13,8 @@
 
 ML-powered system that predicts cloth drying time using an ESP32 sensor node, AWS IoT Core, and a Python FastAPI backend with a Next.js dashboard.
 
+![Drying predictor overview](drying.jpeg)
+
 ## Architecture
 
 ```
